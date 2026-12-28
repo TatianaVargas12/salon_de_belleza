@@ -1,0 +1,552 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rosa Atelier — Salón de Belleza y Estética</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="189099cd71cd8902===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-pink': '#F8C8DC',
+        'brand-pink-deep': '#F4B6C2',
+        'dusty-rose': '#81515B',
+        'whatsapp': '#128C7E',
+        'on-whatsapp': '#121212',
+        'success': '#2E7D4F',
+        'on-success': '#FFFFFF',
+        'success-container': '#E6F4EC',
+        'on-success-container': '#1E5635',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#F4B6C2',
+        'light-on-primary': '#2D2D2D',
+        'light-primary-container': '#F8C8DC',
+        'light-on-primary-container': '#2D2D2D',
+        'light-secondary': '#81515B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FCDADF',
+        'light-on-secondary-container': '#4C242E',
+        'light-tertiary': '#43664A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D3FBD6',
+        'light-on-tertiary-container': '#15371E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#2D2D2D',
+        'light-surface': '#FFF8F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FCF1F2',
+        'light-surface-container': '#F6EBEC',
+        'light-surface-container-high': '#F0E6E6',
+        'light-on-surface': '#2D2D2D',
+        'light-on-surface-variant': '#514346',
+        'light-outline': '#837375',
+        'light-outline-variant': '#E5D5D7',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-5xl mx-auto px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+        <a href="#inicio" class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary-container">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">spa</span>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface leading-tight">Rosa Atelier</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Estética &amp; Cuidado</span>
+          </div>
+        </a>
+
+        <a href="../flujo-reserva/FlujoReserva.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary shadow-sm hover:bg-brand-pink transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Reservar cita</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="inicio" class="flex-1 pb-24">
+      <!-- Hero Section -->
+      <section class="max-w-5xl mx-auto px-page-margin pt-gutter-lg pb-gutter-xl">
+        <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm grid grid-cols-1 md:grid-cols-2 items-center">
+          <div class="p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+            <span class="inline-flex items-center gap-gutter-xs self-start px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low text-light-secondary">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">schedule</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Agenda en tiempo real · Sin registro</span>
+            </span>
+
+            <h1 data-design-text-token="display-lg-mobile" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              Tu momento de calma y belleza, reservado en minutos
+            </h1>
+
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Elige tu tratamiento favorito, consulta precios transparentes y aparta tu horario disponible al instante desde tu celular.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-xs">
+              <a href="#catalogo" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary shadow-sm hover:bg-brand-pink transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Reservar cita ahora</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+              <a href="#horarios" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center min-h-[44px] px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md">Ver horarios</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="h-56 md:h-full min-h-[240px] bg-light-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3NijRKPvX16UIcHmjpCyLz7ppCkPTT_MTOuuBx9HmaCd3yp818UAzLs7PfFr-MtWP3q0dymOQnyec-MUKmyl8LADvuwl1XQoR-mZeW0geDJLGfgXmfgDcKGUY4TEXeCoVmnr6YsKuJIfkPgqTccHblO6nrTbff6_Fqa2RYu_hPSp5Dz-NgGRirYe_-RvuIvTvNo1jV-9DmAQvW-mo9zDx4Ath4NamZng_sUkk66ySYIxeYw" alt="Interior luminoso y minimalista de Rosa Atelier en tonos blancos y rosa pastel" class="w-full h-full object-cover" data-stitch-original-src="517bf443a5706a2c===../../images/hero_salon.jpg">
+          </div>
+        </div>
+      </section>
+
+      <!-- Catálogo de Servicios -->
+      <section id="catalogo" class="max-w-5xl mx-auto px-page-margin pb-section">
+        <div class="flex items-end justify-between gap-gutter-sm mb-gutter-md">
+          <div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Catálogo de servicios</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Selecciona una categoría y personaliza tu opción.</p>
+          </div>
+          <button id="toggle-skeleton-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">hourglass_top</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Vista carga</span>
+          </button>
+        </div>
+
+        <!-- Category Tabs -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="mb-gutter-lg">
+          <div role="tablist" aria-label="Categorías de servicios" class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs">
+            <button role="tab" aria-selected="true" data-cat="all" class="cat-tab shrink-0 min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary shadow-sm transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Todos</span>
+            </button>
+            <button role="tab" aria-selected="false" data-cat="manicura" class="cat-tab shrink-0 min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Manicura</span>
+            </button>
+            <button role="tab" aria-selected="false" data-cat="pedicura" class="cat-tab shrink-0 min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Pedicura</span>
+            </button>
+            <button role="tab" aria-selected="false" data-cat="peinados" class="cat-tab shrink-0 min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Peinados</span>
+            </button>
+            <button role="tab" aria-selected="false" data-cat="pestanas" class="cat-tab shrink-0 min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Pestañas postizas</span>
+            </button>
+            <button role="tab" aria-selected="false" data-cat="depilacion" class="cat-tab shrink-0 min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Depilación con cera</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Skeleton Loading State (Hidden by default) -->
+        <div id="catalog-skeleton" hidden class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md animate-pulse">
+            <div class="flex justify-between items-start gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs w-2/3">
+                <div class="h-5 rounded-sm bg-light-surface-container-high w-3/4"></div>
+                <div class="h-4 rounded-sm bg-light-surface-container w-1/2"></div>
+              </div>
+              <div class="h-5 rounded-sm bg-light-primary-container w-16"></div>
+            </div>
+            <div class="h-10 rounded-sm bg-light-surface-container w-full"></div>
+            <div class="h-11 rounded-full bg-light-surface-container-high w-full"></div>
+          </div>
+          <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md animate-pulse">
+            <div class="flex justify-between items-start gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs w-2/3">
+                <div class="h-5 rounded-sm bg-light-surface-container-high w-3/4"></div>
+                <div class="h-4 rounded-sm bg-light-surface-container w-1/2"></div>
+              </div>
+              <div class="h-5 rounded-sm bg-light-primary-container w-16"></div>
+            </div>
+            <div class="h-10 rounded-sm bg-light-surface-container w-full"></div>
+            <div class="h-11 rounded-full bg-light-surface-container-high w-full"></div>
+          </div>
+        </div>
+
+        <!-- Services Grid -->
+        <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+
+          <!-- Service 1: Manicura -->
+          <article data-category="manicura" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="h-40 rounded-md overflow-hidden bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCb1Zc5duit6sEhql6oYI8V8u5_iAKSft8MGz-k6LPZW6QjKbK4Z-tdl69yG440ruD1TcRXLsHDH7AogDR_JHYH_CyhvwIN2deImRkleB9z_WC9KBBt5jXyP-j4isSFSab-mRgwn7MiPFAx49IThbe9CUBmxMBKybf2OzQye-Q9zTqtZSJXqVcWHbDxOVtM-O8PUvdYXp_kl7jAIYTGD11EGR05PZ-x_fxwBSTzRMSFYtQ5iHfeu-UsRw" alt="Manicura en tonos rosa pastel" class="w-full h-full object-cover" data-stitch-original-src="c85e28ad5a4598a5===../../images/service_manicure.jpg">
+              </div>
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Manicura Atelier</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-gutter-xs mt-gutter-xs">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">schedule</span>
+                    <span class="service-duration">60 min</span>
+                  </p>
+                </div>
+                <span data-design-text-token="title-md" class="service-price font-body text-title-md text-light-secondary tabular-nums">$55.000</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Limpieza rusa de cutícula, exfoliación con rosas, hidratación y esmaltado de acabado impecable.
+              </p>
+
+              <!-- Variant selector -->
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Tipo de manicura</span>
+                <select class="variant-select w-full min-h-[44px] px-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-secondary focus:ring-2 focus:ring-light-primary-container">
+                  <option value="55000|60 min">Semipermanente · $55.000 (60 min)</option>
+                  <option value="38000|45 min">Tradicional · $38.000 (45 min)</option>
+                  <option value="28000|30 min">Solo limpieza de manos · $28.000 (30 min)</option>
+                  <option value="85000|90 min">Soft Gel / Nivelación · $85.000 (90 min)</option>
+                </select>
+              </label>
+            </div>
+
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-end">
+              <a href="../flujo-reserva/FlujoReserva.html" class="w-full inline-flex items-center justify-center min-h-[44px] px-gutter-lg rounded-full bg-light-primary text-light-on-primary hover:bg-brand-pink transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Reservar</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Service 2: Pestañas -->
+          <article data-category="pestanas" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="h-40 rounded-md overflow-hidden bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEoNQTribjrzn1ScjyLzF-exYxGOlF_9XfBAmE0GHAmmGYIYcHSLTGpq9j3WXG_3NUJhcgZMrWQUiOgoPhOke76hNhurIsiB16NLOWLmhE2iCMY5uaxEWiImkbjVl80EtK6NlpXUTYl1wqRqB8fCBLceKaB7EN7_Qf8Pzfiveyj20MbeiH9DspVUDDa1_dqgK-ZPqHzqMssIS9k1ovHrWj2bEP86X5N5o09whCmdwblAqrdnF-NANu" alt="Extensiones de pestañas naturales" class="w-full h-full object-cover" data-stitch-original-src="1ef3001ee8b81bbb===../../images/service_lashes.jpg">
+              </div>
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Extensiones de Pestañas</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-gutter-xs mt-gutter-xs">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">schedule</span>
+                    <span class="service-duration">90 min</span>
+                  </p>
+                </div>
+                <span data-design-text-token="title-md" class="service-price font-body text-title-md text-light-secondary tabular-nums">$110.000</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Diseño personalizado según la forma de tu ojo con fibras ultrafinas hipoalergénicas.
+              </p>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Largo y efecto</span>
+                <select class="variant-select w-full min-h-[44px] px-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-secondary focus:ring-2 focus:ring-light-primary-container">
+                  <option value="110000|90 min">Clásicas (10-12 mm) · $110.000 (90 min)</option>
+                  <option value="135000|105 min">Efecto Rímel (12-14 mm) · $135.000 (105 min)</option>
+                  <option value="155000|120 min">Volumen Híbrido · $155.000 (120 min)</option>
+                </select>
+              </label>
+            </div>
+
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-end">
+              <a href="../flujo-reserva/FlujoReserva.html" class="w-full inline-flex items-center justify-center min-h-[44px] px-gutter-lg rounded-full bg-light-primary text-light-on-primary hover:bg-brand-pink transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Reservar</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Service 3: Pedicura -->
+          <article data-category="pedicura" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Pedicura Spa Relajante</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-gutter-xs mt-gutter-xs">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">schedule</span>
+                    <span class="service-duration">60 min</span>
+                  </p>
+                </div>
+                <span data-design-text-token="title-md" class="service-price font-body text-title-md text-light-secondary tabular-nums">$62.000</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Hidromasaje tibio, retiro de durezas, mascarilla nutritiva de karité y esmaltado duradero.
+              </p>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Opción de servicio</span>
+                <select class="variant-select w-full min-h-[44px] px-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-secondary focus:ring-2 focus:ring-light-primary-container">
+                  <option value="62000|60 min">Semipermanente · $62.000 (60 min)</option>
+                  <option value="48000|50 min">Tradicional · $48.000 (50 min)</option>
+                  <option value="35000|35 min">Solo limpieza de pies · $35.000 (35 min)</option>
+                </select>
+              </label>
+            </div>
+
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-end">
+              <a href="../flujo-reserva/FlujoReserva.html" class="w-full inline-flex items-center justify-center min-h-[44px] px-gutter-lg rounded-full bg-light-primary text-light-on-primary hover:bg-brand-pink transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Reservar</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Service 4: Peinados -->
+          <article data-category="peinados" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Peinado &amp; Cepillado</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-gutter-xs mt-gutter-xs">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">schedule</span>
+                    <span class="service-duration">50 min</span>
+                  </p>
+                </div>
+                <span data-design-text-token="title-md" class="service-price font-body text-title-md text-light-secondary tabular-nums">$50.000</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Lavado revitalizante, protección térmica, ondas suaves o recogido elegante para eventos.
+              </p>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Estilo de peinado</span>
+                <select class="variant-select w-full min-h-[44px] px-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-secondary focus:ring-2 focus:ring-light-primary-container">
+                  <option value="50000|50 min">Sencillo · $50.000 (50 min)</option>
+                  <option value="78000|75 min">Con accesorios · $78.000 (75 min)</option>
+                </select>
+              </label>
+            </div>
+
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-end">
+              <a href="../flujo-reserva/FlujoReserva.html" class="w-full inline-flex items-center justify-center min-h-[44px] px-gutter-lg rounded-full bg-light-primary text-light-on-primary hover:bg-brand-pink transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Reservar</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Service 5: Depilación -->
+          <article data-category="depilacion" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="service-card rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Depilación con Cera Tibia</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant flex items-center gap-gutter-xs mt-gutter-xs">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">schedule</span>
+                    <span class="service-duration">30 min</span>
+                  </p>
+                </div>
+                <span data-design-text-token="title-md" class="service-price font-body text-title-md text-light-secondary tabular-nums">$32.000</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Cera elástica de baja temperatura con extracto de manzanilla y loción calmante post-depilación.
+              </p>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Zona a tratar</span>
+                <select class="variant-select w-full min-h-[44px] px-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-secondary focus:ring-2 focus:ring-light-primary-container">
+                  <option value="32000|30 min">Diseño de cejas + bozo · $32.000 (30 min)</option>
+                  <option value="45000|30 min">Axilas + media pierna · $45.000 (30 min)</option>
+                  <option value="68000|45 min">Pierna completa · $68.000 (45 min)</option>
+                </select>
+              </label>
+            </div>
+
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-end">
+              <a href="../flujo-reserva/FlujoReserva.html" class="w-full inline-flex items-center justify-center min-h-[44px] px-gutter-lg rounded-full bg-light-primary text-light-on-primary hover:bg-brand-pink transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Reservar</span>
+              </a>
+            </footer>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Horarios y Contacto -->
+      <section id="horarios" class="max-w-5xl mx-auto px-page-margin pb-gutter-xl">
+        <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg md:p-gutter-xl grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Horarios de atención</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Atendemos con cita previa para dedicarte el tiempo que mereces sin esperas.
+            </p>
+            <ul class="flex flex-col gap-gutter-xs pt-gutter-xs">
+              <li class="flex justify-between py-gutter-xs border-b border-light-outline-variant">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Lunes a Viernes</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface tabular-nums">9:00 AM – 7:00 PM</span>
+              </li>
+              <li class="flex justify-between py-gutter-xs border-b border-light-outline-variant">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Sábados</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface tabular-nums">9:00 AM – 6:00 PM</span>
+              </li>
+              <li class="flex justify-between py-gutter-xs">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Domingos y festivos</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Cerrado</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm justify-between bg-light-surface-container-low rounded-lg p-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Visítanos o escríbenos</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">location_on</span>
+                Calle 82 #12-34, Local 204 · Zona T, Bogotá
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-light-secondary" aria-hidden="true">call</span>
+                <span class="tabular-nums">+57 310 458 9210</span>
+              </p>
+            </div>
+            <div class="pt-gutter-sm flex items-center justify-between border-t border-light-outline-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">¿Eres del equipo?</span>
+              <a href="../admin-login/AdminLogin.html" data-design-text-token="label-md" class="font-label text-label-md text-light-secondary hover:underline">
+                Acceso administrativo
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/573104589210?text=Hola%20Rosa%20Atelier,%20quiero%20consultar%20sobre%20una%20cita" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-gutter-xs min-h-[48px] px-gutter-md py-gutter-sm rounded-full bg-success-container text-on-success-container border border-success shadow-md hover:bg-light-tertiary-container transition-colors duration-state-change">
+      <span class="material-symbols-outlined text-[22px]" aria-hidden="true">chat</span>
+      <span data-design-text-token="label-md" class="font-label text-label-md">WhatsApp</span>
+    </a>
+
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.cat-tab');
+      const cards = document.querySelectorAll('.service-card');
+      const skeletonBtn = document.getElementById('toggle-skeleton-btn');
+      const skeletonEl = document.getElementById('catalog-skeleton');
+      const gridEl = document.getElementById('services-grid');
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const cat = tab.getAttribute('data-cat');
+          tabs.forEach(t => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.className = active
+              ? 'cat-tab shrink-0 min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary shadow-sm transition-colors duration-state-change'
+              : 'cat-tab shrink-0 min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change';
+          });
+          cards.forEach(card => {
+            const match = cat === 'all' || card.getAttribute('data-category') === cat;
+            card.hidden = !match;
+          });
+        });
+      });
+
+      document.querySelectorAll('.variant-select').forEach(select => {
+        select.addEventListener('change', (e) => {
+          const [price, duration] = e.target.value.split('|');
+          const card = e.target.closest('.service-card');
+          const formatted = '$' + Number(price).toLocaleString('es-CO');
+          card.querySelector('.service-price').textContent = formatted;
+          card.querySelector('.service-duration').textContent = duration;
+        });
+      });
+
+      document.querySelectorAll('.variant-option').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const card = btn.closest('.service-card');
+          const group = btn.closest('[role="radiogroup"]');
+          group.querySelectorAll('.variant-option').forEach(opt => {
+            const active = opt === btn;
+            opt.setAttribute('aria-checked', active ? 'true' : 'false');
+            opt.className = active
+              ? 'variant-option w-full min-h-[44px] px-gutter-md py-gutter-xs rounded-md bg-light-primary-container border border-light-secondary text-light-on-surface flex items-center justify-between gap-gutter-sm text-left transition-colors duration-state-change'
+              : 'variant-option w-full min-h-[44px] px-gutter-md py-gutter-xs rounded-md bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container flex items-center justify-between gap-gutter-sm text-left transition-colors duration-state-change';
+            const dot = opt.querySelector('.option-dot');
+            if (dot) {
+              dot.className = active
+                ? 'option-dot w-2.5 h-2.5 rounded-full bg-light-secondary shrink-0'
+                : 'option-dot w-2.5 h-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest shrink-0';
+            }
+          });
+          const price = btn.getAttribute('data-price');
+          const duration = btn.getAttribute('data-duration');
+          card.querySelector('.service-price').textContent = '$' + Number(price).toLocaleString('es-CO');
+          card.querySelector('.service-duration').textContent = duration;
+        });
+      });
+
+      let showingSkeleton = false;
+      skeletonBtn.addEventListener('click', () => {
+        showingSkeleton = !showingSkeleton;
+        skeletonEl.hidden = !showingSkeleton;
+        gridEl.hidden = showingSkeleton;
+        skeletonBtn.querySelector('span[data-design-text-token]').textContent = showingSkeleton ? 'Ver catálogo' : 'Vista carga';
+      });
+    })();
+  </script>
+
+
+</body></html>

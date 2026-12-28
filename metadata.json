@@ -1,0 +1,6 @@
+{
+  "name": "Rosa Atelier",
+  "description": "Plataforma de reservas en tiempo real, catálogo de servicios y panel administrativo para el salón de belleza y estética Rosa Atelier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
